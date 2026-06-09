@@ -1,0 +1,10 @@
+Line 9: Invalid field count | invalid_line_without_semicolons
+Line 10: Item 6 not found | 6;1;Товара с id=6 не существует
+Line 11: Client 99 not found | 1;99;Клиента с id=99 не существует
+Line 12: Invalid item_id | ;1;Пустой item_id
+Line 13: Invalid customer_id | 1;;Пустой customer_id
+Line 14: Empty comment | 1;1;
+Line 15: Invalid item_id | abc;1;Некорректный item_id
+Line 16: Invalid customer_id | 1;abc;Некорректный customer_id
+Line 17: Invalid item_id | -1;1;Отрицательный item_id
+Line 18: Invalid customer_id | 1;-1;Отрицательный customer_id
